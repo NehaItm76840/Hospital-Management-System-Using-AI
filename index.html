@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System Using AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏥 Hospital Management System (AI Enabled)</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- Patient Registration -->
+        <section class="card">
+            <h2>Patient Registration</h2>
+            <input type="text" id="pname" placeholder="Enter patient name">
+            <input type="number" id="page" placeholder="Enter age">
+            <input type="text" id="pgender" placeholder="Enter gender">
+            <button onclick="registerPatient()">Register</button>
+            <p id="registerMsg"></p>
+        </section>
+
+        <!-- Appointment Booking -->
+        <section class="card">
+            <h2>Book Appointment</h2>
+            <input type="text" id="aname" placeholder="Enter patient name">
+            <input type="text" id="adoctor" placeholder="Enter doctor name">
+            <input type="date" id="adate">
+            <button onclick="bookAppointment()">Book</button>
+            <p id="appointMsg"></p>
+        </section>
+
+        <!-- AI Symptom Checker -->
+        <section class="card">
+            <h2>AI Symptom Checker 🤖</h2>
+            <input type="text" id="symptoms" placeholder="Enter symptoms (e.g., fever, cough)">
+            <button onclick="checkSymptoms()">Check</button>
+            <p id="aiResult"></p>
+        </section>
+
+        <!-- Doctor List -->
+        <section class="card">
+            <h2>Our Doctors</h2>
+            <ul id="doctorList">
+                <li>Dr. Sharma - Cardiologist</li>
+                <li>Dr. Priya - Neurologist</li>
+                <li>Dr. Neha - Orthopedic</li>
+                <li>Dr. Meera - Pediatrician</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
